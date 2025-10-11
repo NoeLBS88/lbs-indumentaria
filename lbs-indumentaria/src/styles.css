@@ -1,0 +1,34 @@
+
+:root{--bg:#0b0b0b;--card:#111;--muted:#9ca3af;--accent:#e11d48;--white:#ffffff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:linear-gradient(180deg,#070707,#0f0f0f);color:var(--white)}
+.app-root{min-height:100vh}
+.header{background:linear-gradient(90deg,#060606,#111);padding:16px;border-bottom:3px solid rgba(225,29,72,0.06)}
+.header-inner{display:flex;align-items:center;gap:16px;max-width:1100px;margin:0 auto}
+.logo{height:72px;object-fit:contain;border-radius:8px;padding:6px;background:#000;border:2px solid rgba(255,255,255,0.04)}
+.title{font-size:20px;margin:0}
+.alias{color:var(--muted);margin-top:6px}
+.container{max-width:1150px;margin:22px auto;display:grid;grid-template-columns:1fr 380px;gap:20px;padding:0 12px}
+.catalog h2{margin:0 0 12px 0;font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,0.6)}
+.card-img{width:100%;height:170px;object-fit:cover}
+.card-body{padding:12px}
+.desc{color:var(--muted);font-size:13px;margin:6px 0}
+.price-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.price{font-weight:700}
+.size-select{background:#0b0b0b;border:1px solid #222;padding:6px;border-radius:6px;color:var(--white)}
+.btn{padding:8px 10px;border-radius:8px;border:none;background:transparent;color:var(--white);cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#ff7b7b);color:#000;font-weight:700}
+.btn.whatsapp{background:#25D366;color:#000;border-radius:8px;padding:8px 10px;text-decoration:none;display:inline-block}
+.sidebar{display:flex;flex-direction:column;gap:12px}
+.cart, .chat, .admin-panel, .music-panel{background:#0f0f0f;padding:12px;border-radius:10px}
+.cart-list{list-style:none;padding:0;margin:0}
+.muted{color:var(--muted);font-size:12px}
+.order-form input, .order-form textarea{width:100%;padding:8px;margin:6px 0;border-radius:8px;background:#0b0b0b;border:1px solid #222;color:var(--white)}
+.chat-box{max-height:160px;overflow:auto;padding:6px;border-radius:8px;background:#070707}
+.chat-msg{padding:8px;margin-bottom:6px;background:#111;border-radius:8px}
+.chat-input{display:flex;gap:6px;margin-top:8px}
+.chat-input input{flex:1;padding:8px;border-radius:8px;background:#0b0b0b;border:1px solid #222;color:var(--white)}
+.admin-editor input, .admin-editor textarea{width:100%;padding:8px;margin:6px 0;border-radius:8px;background:#0b0b0b;border:1px solid #222;color:var(--white)}
+.footer{text-align:center;padding:18px;color:var(--muted);border-top:1px solid rgba(255,255,255,0.03);margin-top:24px}
+@media(max-width:900px){.container{grid-template-columns:1fr}.header-inner{flex-direction:column;gap:8px}}
